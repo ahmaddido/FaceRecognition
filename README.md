@@ -31,6 +31,5 @@ The work flow:
 4. build a transfer learning model
 5. train the model 
 6. evaluation 
-7. analyze correct and incorrect predictions
 
 
