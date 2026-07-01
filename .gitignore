@@ -1,0 +1,35 @@
+# macOS system files
+.DS_Store
+
+# python cache files
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# virtual environment
+.venv/
+env/
+venv/
+
+# private dataset
+data/raw/
+data/processed/
+data/challenge/
+backup/
+
+# trained models
+models/
+*.keras
+*.h5
+*.tflite
+
+# generated reports
+reports/figures/
+reports/*.pdf
+
+# final submission files
+submissions/
+*.zip
+

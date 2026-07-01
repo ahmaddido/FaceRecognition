@@ -1,0 +1,14 @@
+to my future self for this project or other projects :D
+
+tensorflow==2.21.0
+jupyterlab
+notebook
+ipykernel
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+opencv-python
+
+inside the virtual environmet.
